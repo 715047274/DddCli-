@@ -1,0 +1,56 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.lock
+
+# Dependency directories
+node_modules/
+packages/
+vendor/
+
+# Build output
+dist/
+build/
+bin/
+obj/
+out/
+
+# Environment files
+.env
+.env.*
+*.secret
+*.key
+
+# Coverage and test output
+coverage/
+test-results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Mac system files
+.DS_Store
+
+# Backup files
+*~
+*.orig
+
+# Git merge files
+*.merge_file
