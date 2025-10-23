@@ -1,0 +1,140 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "Spectre.Console/0.52.1-preview.0.5": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Spectre.Console.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Spectre.Console.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "DddCli.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "Spectre.Console": "0.52.1-preview.0.5"
+        },
+        "compile": {
+          "bin/placeholder/DddCli.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DddCli.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Spectre.Console/0.52.1-preview.0.5": {
+      "sha512": "N4I33Huqz/73eJXzAlmMrIpa07v5CFQKfNr6BuIg8TR6dwvGxLD4DnYHFraUIE0Rfus4/GnNbC1hlM7VFVGOGQ==",
+      "type": "package",
+      "path": "spectre.console/0.52.1-preview.0.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net8.0/Spectre.Console.dll",
+        "lib/net8.0/Spectre.Console.xml",
+        "lib/net9.0/Spectre.Console.dll",
+        "lib/net9.0/Spectre.Console.xml",
+        "lib/netstandard2.0/Spectre.Console.dll",
+        "lib/netstandard2.0/Spectre.Console.xml",
+        "logo.png",
+        "spectre.console.0.52.1-preview.0.5.nupkg.sha512",
+        "spectre.console.nuspec"
+      ]
+    },
+    "DddCli.Core/1.0.0": {
+      "type": "project",
+      "path": "../DddCli.Core/DddCli.Core.csproj",
+      "msbuildProject": "../DddCli.Core/DddCli.Core.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "DddCli.Core >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/kevinkevin/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Commands/DddCli.Commands.csproj",
+      "projectName": "DddCli.Commands",
+      "projectPath": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Commands/DddCli.Commands.csproj",
+      "packagesPath": "/Users/kevinkevin/.nuget/packages/",
+      "outputPath": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Commands/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/kevinkevin/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Core/DddCli.Core.csproj": {
+              "projectPath": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Core/DddCli.Core.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.13, 8.0.13]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/Users/kevinkevin/.dotnet/sdk/9.0.200/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

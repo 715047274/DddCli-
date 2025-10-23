@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "9i8LAfuEfDE=",
+  "success": true,
+  "projectFilePath": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli/DddCli.csproj",
+  "expectedPackageFiles": [
+    "/Users/kevinkevin/.nuget/packages/spectre.console/0.52.1-preview.0.5/spectre.console.0.52.1-preview.0.5.nupkg.sha512",
+    "/Users/kevinkevin/.nuget/packages/microsoft.netcore.app.ref/8.0.13/microsoft.netcore.app.ref.8.0.13.nupkg.sha512",
+    "/Users/kevinkevin/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.13/microsoft.aspnetcore.app.ref.8.0.13.nupkg.sha512",
+    "/Users/kevinkevin/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.13/microsoft.netcore.app.host.osx-arm64.8.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
