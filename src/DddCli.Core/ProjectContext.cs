@@ -4,15 +4,16 @@ namespace DddCli.Core
 {
     public class ProjectContext
     {
-        public string AppName { get; set; } = default!;
-        public string Framework { get; set; } = "net8.0";
-        public bool IncludeWorker { get; set; }
-        public bool IncludeBlazor { get; set; }
-        public bool IncludeMigration { get; set; }
-
-        public OverwriteBehavior Overwrite { get; set; } = OverwriteBehavior.Ask;
-
-        public string RootPath => Path.Combine(Directory.GetCurrentDirectory(), AppName);
+        public string AppName { get; }
+        public string RootPath { get; }
         public string SrcPath => Path.Combine(RootPath, "src");
+        public OverwriteBehavior Overwrite { get; }
+
+        public ProjectContext(string appName, OverwriteBehavior overwrite)
+        {
+            AppName = appName;
+            RootPath = Path.Combine(Directory.GetCurrentDirectory(), appName);
+            Overwrite = overwrite;
+        }
     }
 }

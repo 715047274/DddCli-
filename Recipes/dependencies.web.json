@@ -1,0 +1,14 @@
+{
+  "name": "web",
+  "description": "Basic web DDD dependencies (Apache 2.0 only)",
+  "packages": [
+    { "project": "Api", "name": "Microsoft.EntityFrameworkCore.Design", "version": "8.0.0" },
+    { "project": "Data", "name": "Microsoft.EntityFrameworkCore.Sqlite", "version": "8.0.0" },
+    { "project": "Core", "name": "FluentValidation", "version": "11.9.0" },
+    { "project": "Api", "name": "FluentValidation.DependencyInjectionExtensions", "version": "11.9.0" },
+    { "project": "Api", "name": "Microsoft.Extensions.Logging.Abstractions" },
+    { "project": "Core", "name": "Microsoft.Extensions.DependencyInjection.Abstractions" },
+    { "project": "Core", "name": "MediatR.Lite", "version": "2.0.4" },
+    { "project": "Api", "name": "MediatR.Lite.Microsoft.DependencyInjection", "version": "2.0.4" }
+  ]
+}

@@ -6,62 +6,40 @@ namespace DddCli.Core
 {
     public static class FileHelper
     {
-        public static bool EnsureDirectory(string path, OverwriteBehavior behavior)
+        public static void EnsureDirectory(string path, OverwriteBehavior overwrite)
         {
-            if (!Directory.Exists(path))
+            if (Directory.Exists(path))
             {
-                Directory.CreateDirectory(path);
-                return true;
-            }
-
-            switch (behavior)
-            {
-                case OverwriteBehavior.Skip:
+                if (overwrite == OverwriteBehavior.Skip)
+                {
                     AnsiConsole.MarkupLine($"[yellow]Skipped existing folder:[/] {path}");
-                    return false;
+                    return;
+                }
 
-                case OverwriteBehavior.Ask:
-                    if (!AnsiConsole.Confirm($"[yellow]Folder {path} already exists. Overwrite?[/]"))
-                        return false;
-                    Directory.Delete(path, true);
-                    Directory.CreateDirectory(path);
-                    return true;
+                if (overwrite == OverwriteBehavior.Ask &&
+                    !AnsiConsole.Confirm($"Folder {path} exists. Overwrite?"))
+                    return;
 
-                case OverwriteBehavior.Overwrite:
-                    Directory.Delete(path, true);
-                    Directory.CreateDirectory(path);
-                    return true;
+                Directory.Delete(path, true);
             }
-
-            return false;
+            Directory.CreateDirectory(path);
         }
 
-        public static bool EnsureFile(string path, OverwriteBehavior behavior, Func<string>? contentGenerator = null)
+        public static bool HandleExistingFile(string path, OverwriteBehavior overwrite)
         {
-            if (!File.Exists(path))
+            if (!File.Exists(path)) return true;
+
+            if (overwrite == OverwriteBehavior.Skip)
             {
-                if (contentGenerator != null)
-                    File.WriteAllText(path, contentGenerator());
-                return true;
+                AnsiConsole.MarkupLine($"[yellow]Skipped existing file:[/] {path}");
+                return false;
             }
 
-            switch (behavior)
-            {
-                case OverwriteBehavior.Skip:
-                    AnsiConsole.MarkupLine($"[yellow]Skipped existing file:[/] {path}");
-                    return false;
+            if (overwrite == OverwriteBehavior.Ask &&
+                !AnsiConsole.Confirm($"File {path} exists. Overwrite?"))
+                return false;
 
-                case OverwriteBehavior.Ask:
-                    if (!AnsiConsole.Confirm($"[yellow]File {path} already exists. Overwrite?[/]"))
-                        return false;
-                    break;
-
-                case OverwriteBehavior.Overwrite:
-                    break;
-            }
-
-            if (contentGenerator != null)
-                File.WriteAllText(path, contentGenerator());
+            File.Delete(path);
             return true;
         }
     }

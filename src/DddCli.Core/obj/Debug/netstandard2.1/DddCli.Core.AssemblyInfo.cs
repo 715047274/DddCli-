@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DddCli.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+622dd75bcde80fd39c58f5ececff1b069652c8c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("DddCli.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DddCli.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
