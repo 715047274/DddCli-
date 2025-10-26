@@ -2,13 +2,23 @@
 .DS_Store
 Thumbs.db
 
+# Build results
+bin/
+obj/
+out/
+TestResults/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+
 # IDEs and editors
 .vscode/
 .idea/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+
 
 # Logs and temporary files
 *.log
@@ -54,3 +64,4 @@ __pycache__/
 
 # Git merge files
 *.merge_file
+

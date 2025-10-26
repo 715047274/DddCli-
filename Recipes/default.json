@@ -1,0 +1,34 @@
+{
+  "name": "default",
+  "frameworks": {
+    "core": "netstandard2.1",
+    "infrastructure": "net5.0",
+    "presentation": "net5.0"
+  },
+  "projects": {
+    "core": [
+      { "name": "Domain", "type": "classlib" },
+      { "name": "Application", "type": "classlib" }
+    ],
+    "infrastructure": [
+      { "name": "Data", "type": "classlib" },
+      { "name": "Shared", "type": "classlib" }
+    ],
+    "presentation": [
+      { "name": "WebApi", "type": "webapi" }
+    ]
+  },
+  "dependencies": {
+    "Data": [
+      "Microsoft.EntityFrameworkCore.Sqlite@5.0.0",
+      "Microsoft.EntityFrameworkCore.Design@5.0.0",
+      "MediatR",
+      "MediatR.Extensions.Microsoft.DependencyInjection",
+      "FluentValidation",
+      "FluentValidation.DependencyInjectionExtensions",
+      "Microsoft.Extensions.Logging.Abstractions"
+    ],
+    "Application": [],
+    "WebApi": []
+  }
+}
