@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "jQKxkn1Qb/o=",
+  "dgSpecHash": "LsxuYaujhIU=",
   "success": true,
   "projectFilePath": "/Users/kevinkevin/dotnet_workspace/DddCli/src/DddCli.Core/DddCli.Core.csproj",
   "expectedPackageFiles": [
+    "/Users/kevinkevin/.nuget/packages/newtonsoft.json/13.0.1/newtonsoft.json.13.0.1.nupkg.sha512",
     "/Users/kevinkevin/.nuget/packages/spectre.console/0.52.1-preview.0.5/spectre.console.0.52.1-preview.0.5.nupkg.sha512",
     "/Users/kevinkevin/.nuget/packages/system.memory/4.6.3/system.memory.4.6.3.nupkg.sha512"
   ],

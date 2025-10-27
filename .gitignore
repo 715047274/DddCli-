@@ -35,9 +35,7 @@ vendor/
 # Build output
 dist/
 build/
-bin/
-obj/
-out/
+
 
 # Environment files
 .env

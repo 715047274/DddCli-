@@ -105,6 +105,10 @@
         "netstandard2.1": {
           "targetAlias": "netstandard2.1",
           "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
             "Spectre.Console": {
               "target": "Package",
               "version": "[0.52.1-preview.0.5, )"

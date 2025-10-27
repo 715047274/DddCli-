@@ -13,7 +13,7 @@ namespace DddCli
         {
             AnsiConsole.MarkupLine("[bold blue]🧩 DDD CLI Tool[/]");
             AnsiConsole.WriteLine();
-
+         /*
             if (args.Length == 0)
             {
                 ShowHelp();
@@ -46,6 +46,7 @@ namespace DddCli
             {
                 AnsiConsole.MarkupLine($"[red]⚠️ Command failed:[/] {ex.Message}");
             }
+            */
         }
 
         private static void ShowHelp()
